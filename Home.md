@@ -10,4 +10,7 @@
 
 ### 
 
+***
+[GITHUB PAGE](https://dudlakmateusz.github.io/hangman-wsei/)
+
 
