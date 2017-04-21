@@ -5,5 +5,5 @@
 ## Zapraszamy do gry!!!
 
 ### 
-https://dudlakmateusz.github.io/hangman-wsei/
+[Github webpage](https://dudlakmateusz.github.io/hangman-wsei/)
 
