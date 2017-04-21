@@ -1,3 +1,4 @@
+# HANGAM WSEI
 * [Home](https://github.com/dudlakmateusz/hangman-wsei/wiki)
 * [Zasady gry](https://github.com/dudlakmateusz/hangman-wsei/wiki/Zasady-gry)
 * [O grze](https://github.com/dudlakmateusz/hangman-wsei/wiki/O-grze.)
