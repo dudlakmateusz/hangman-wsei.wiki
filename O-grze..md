@@ -4,4 +4,4 @@ Gra powstała z myślą o fanach serialu telewizyjnego "Gra o Tron", oraz wszyst
 
 
 
-* [Home](https://github.com/dudlakmateusz/hangman-wsei/wiki)
+_[Home](https://github.com/dudlakmateusz/hangman-wsei/wiki)_
