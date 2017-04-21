@@ -1,1 +1,1 @@
-* Home
+* [Home](https://github.com/dudlakmateusz/hangman-wsei/wiki)
