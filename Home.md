@@ -4,7 +4,4 @@
 
 ## Zapraszamy do gry!!!
 
-***
-
-
 
