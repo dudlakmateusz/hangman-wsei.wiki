@@ -10,5 +10,5 @@
 ## Zapraszamy do gry!!!
 
 ### 
-[Github webpage](https://dudlakmateusz.github.io/hangman-wsei/)
+_[Home](https://github.com/dudlakmateusz/hangman-wsei/wiki)_
 
