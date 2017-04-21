@@ -4,4 +4,5 @@ Grę stworzył dwuosobowy zespół w składzie:
 * Bartosz Pieczara (team menager)
 
 * Mateusz Dudłak
+
 mateusz.dudlak@gmail.com
