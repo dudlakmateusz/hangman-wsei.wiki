@@ -2,4 +2,9 @@
 
 ![](https://github.com/dudlakmateusz/hangman-wsei/blob/master/www/res/screen/windows/SplashScreen.scale-100.png)
 
-## > Zapraszamy do gry!!!
+## Zapraszamy do gry!!!
+
+***
+
+
+
