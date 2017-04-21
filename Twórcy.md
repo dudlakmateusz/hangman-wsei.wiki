@@ -8,4 +8,4 @@ mateusz.dudlak@gmail.com
 
 
 
-`[Home](https://github.com/dudlakmateusz/hangman-wsei/wiki)`
+_[Home](https://github.com/dudlakmateusz/hangman-wsei/wiki)_
