@@ -2,5 +2,6 @@ Gra została stworzona na potrzebę zaliczenia przedmiotu ale przede wszystkim d
 
 Grę stworzył dwuosobowy zespół w składzie:
 * Bartosz Pieczara (team menager)
-* Mateusz Dudłak
 
+* Mateusz Dudłak
+mateusz.dudlak@gmail.com
