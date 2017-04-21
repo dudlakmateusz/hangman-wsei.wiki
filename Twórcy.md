@@ -5,3 +5,7 @@ Grę stworzył dwuosobowy zespół w składzie:
 
 * Mateusz Dudłak
 mateusz.dudlak@gmail.com
+
+
+
+* [Home](https://github.com/dudlakmateusz/hangman-wsei/wiki)
