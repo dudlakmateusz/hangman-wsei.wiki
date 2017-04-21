@@ -1,4 +1,4 @@
-Gra została stworzona na potrzebę zaliczenia przedmiotu ale przede wszystkim dla dobrej zabawy 😃
+Gra została stworzona na potrzebę zaliczenia przedmiotu ale przede wszystkim dla dobrej zabawy :grinning
 
 Grę stworzył dwuosobowy zespół w składzie:
 * Bartosz Pieczara (team menager)
