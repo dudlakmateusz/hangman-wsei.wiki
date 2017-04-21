@@ -3,4 +3,4 @@ Gracz wybiera litery które wg niego znajdują się w haśle, gdy odgadnie wszys
 
 
 
-* [Home](https://github.com/dudlakmateusz/hangman-wsei/wiki)
+_[Home](https://github.com/dudlakmateusz/hangman-wsei/wiki)_
