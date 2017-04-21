@@ -1,0 +1,6 @@
+Gra została stworzona na potrzebę zaliczenia przedmiotu ale przede wszystkim dla dobrej zabawy 😃
+
+Grę stworzył dwuosobowy zespół w składzie:
+* Bartosz Pieczara
+* Mateusz Dudłak
+
