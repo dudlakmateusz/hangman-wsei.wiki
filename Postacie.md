@@ -14,7 +14,13 @@ Król Joffrey I Baratheon, zwany też Młodym Uzurpatorem – najstarszy syn kr�
 ![](https://github.com/dudlakmateusz/hangman-wsei/blob/master/www/img/p03.jpg)
 Renly Baratheon – trzecie dziecko i syn lorda Steffona Baratheona i lady Cassany z rodu Estermontów. Lord Końca Burzy, Król Andalów, Rhoynarów i Pierwszych Ludzi oraz władca Siedmiu Królestw. Mąż Margaery Tyrell. Zamordowany w swoim namiocie pod Końcem Burzy w niejasnych okolicznościach, prawdopodobnie przez swojego brata, Stannisa.
 
+##  Khal Drogo
+![](https://github.com/dudlakmateusz/hangman-wsei/blob/master/www/img/p04.jpg)
+Drogo jest Khalem, który obiecuje pomóc w odzyskaniu Siedmiu Królestw jego żonie, Daenerys Targaryen. Jest potężnym wojownikiem którego obawia się wielu. Jego Khalasar składa się z 40 tysięcy Dothraków.
 
+## Daenerys Targaryen
+![](https://github.com/dudlakmateusz/hangman-wsei/blob/master/www/img/p05.jpg)
+Prawowita dziedziczka Żelaznego Tronu. Córka Aerysa II Targaryena i jego żony-siostry Rhaelli, która zmarła podczas porodu. Młodsza siostra Rhaegara i Viserysa. Matka trzech smoków, którym nadała imiona od swoich nieżyjących bliskich: Drogon, Viserion i Rhaegal.
 
 
 ***
