@@ -3,11 +3,11 @@ Aplikacja została stworzona na potrzebę zaliczenia przedmiotu ale przede wszys
 Grę stworzył dwuosobowy zespół w składzie:
 * Bartosz Pieczara (team menager)
 
-* * bartek6824@gmail.com
+  bartek6824@gmail.com
 
 * Mateusz Dudłak
 
-mateusz.dudlak@gmail.com
+  mateusz.dudlak@gmail.com
 
 
 
